@@ -39,4 +39,9 @@ Test the calculator in the preview and confirm the 3D effects render correctly
 Add keyboard input support
 Add a history panel of past calculations
 Add memory keys (M+, MR, MC)
-Add statistics functions (mean, standard deviation, regression)
+Add statistics functions (mean, standard deviation, regression) 
+
+
+
+***I already deployed the web***
+***here is the link : https://3d-scientific-calculator.buildify.build ***
